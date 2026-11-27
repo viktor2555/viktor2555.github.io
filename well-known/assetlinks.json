@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.viktor2555.oraculo",
+    "sha256_cert_fingerprints": [
+      "BE:14:B3:1C:D4:95:B1:AA:4C:D9:BE:D4:66:E4:0C:A8:4B:90:45:FD:D9:85:88:66:B0:8C:56:A0:ED:26:A9:C5"
+    ]
+  }
+}]
